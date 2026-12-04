@@ -1,0 +1,6 @@
+record_id,component,cost_category,cost_gbp,reporting_period,data_classification,source_reference,verification_status,assumptions
+SYN-001,Main Site,Illustrative baseline,1000000000,Illustrative period A,Synthetic,"Created for software demonstration; not a UKHSA reported figure",Not applicable,"Synthetic baseline example only"
+SYN-002,Main Site,Illustrative revised,1120000000,Illustrative period B,Synthetic,"Created for software demonstration; not a UKHSA reported figure",Not applicable,"Synthetic revised example only; scope and reporting basis are illustrative"
+SYN-003,H50 High Containment Building,Illustrative baseline,500000000,Illustrative period A,Synthetic,"Created for software demonstration; not a UKHSA reported figure",Not applicable,"Synthetic baseline example only"
+SYN-004,H50 High Containment Building,Illustrative revised,575000000,Illustrative period B,Synthetic,"Created for software demonstration; not a UKHSA reported figure",Not applicable,"Synthetic revised example only"
+SYN-005,Programme support,Illustrative cost,75000000,Illustrative period B,Synthetic,"Created for software demonstration; not a UKHSA reported figure",Not applicable,"Synthetic additional cost example only"
